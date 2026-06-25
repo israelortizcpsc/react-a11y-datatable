@@ -1,1 +1,1 @@
-{"root":["./src/main.tsx","./src/setuptests.ts","./src/vite-env.d.ts","./src/datatable/types.ts","./src/demo/app.tsx"],"version":"5.9.3"}
+{"root":["./src/main.tsx","./src/setuptests.ts","./src/vite-env.d.ts","./src/datatable/datatable.tsx","./src/datatable/types.ts","./src/demo/app.tsx"],"version":"5.9.3"}
