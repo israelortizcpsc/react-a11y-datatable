@@ -1,0 +1,99 @@
+:root {
+  color-scheme: light;
+  --dt-text: #111827;
+  --dt-muted: #4b5563;
+  --dt-border: #e5e7eb;
+  --dt-surface: #ffffff;
+  --dt-head-bg: #f9fafb;
+  --dt-zebra: #fcfcfd;
+  --dt-row-hover: #f3f6fb;
+  --dt-focus: #2563eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f5f7;
+  color: var(--dt-text);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial,
+    sans-serif;
+  line-height: 1.5;
+}
+
+.page {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+.page__header {
+  margin-bottom: 1.75rem;
+}
+
+.page h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.875rem;
+}
+
+.page__lede {
+  margin: 0 0 0.5rem;
+  max-width: 48rem;
+  color: var(--dt-muted);
+}
+
+.page__hint {
+  margin: 0;
+  max-width: 48rem;
+  font-size: 0.875rem;
+  color: var(--dt-muted);
+}
+
+.page code {
+  font-size: 0.9em;
+  background: #eef0f3;
+  padding: 0.05em 0.35em;
+  border-radius: 0.25rem;
+}
+
+kbd {
+  font: inherit;
+  font-size: 0.8125rem;
+  padding: 0.1em 0.4em;
+  background: #fff;
+  border: 1px solid var(--dt-border);
+  border-bottom-width: 2px;
+  border-radius: 0.3rem;
+}
+
+/* Status pills used by the demo's Status column. */
+.status {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status--planning {
+  background: #eef2ff;
+  color: #3730a3;
+}
+
+.status--progress {
+  background: #ecfdf5;
+  color: #065f46;
+}
+
+.status--hold {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status--done {
+  background: #eaf2ff;
+  color: #1e40af;
+}
