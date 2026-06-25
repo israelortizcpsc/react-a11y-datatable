@@ -8,6 +8,16 @@ exposes correct semantics to assistive technology.
 It ships as a single component driven by a column config, so it works for any row
 shape, plus a demo page seeded with ~100 synthetic capital-project rows.
 
+![Walkthrough: sorting by cost, filtering, and paging through the table](docs/demo.gif)
+
+<p align="center"><sub>Sort cycles asc → desc → off, the filter is debounced, and pagination resets on a new query.</sub></p>
+
+### Screens
+
+| Overview | Sorted by cost (desc) | Filtered |
+| --- | --- | --- |
+| ![Default table view](docs/overview.png) | ![Rows sorted by cost descending](docs/sorted-by-cost.png) | ![Table filtered to the Energy sector](docs/filtered.png) |
+
 ```
 src/
   DataTable/
@@ -32,6 +42,10 @@ npm run build      # type-check (strict) + production build
 ```
 
 Requires Node 20+.
+
+The README media (`docs/*.png`, `docs/demo.gif`) is generated from the live demo
+with `npm run media` (Playwright + a pure-JS GIF encoder; run `npx playwright
+install chromium` once first, with the dev server running).
 
 ## Usage
 
